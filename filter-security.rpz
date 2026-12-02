@@ -1,6 +1,6 @@
 $TTL 60
 @    IN    SOA        localhost.  filters.puredns.org.  (
-           20261201   ;     serial
+           20261202   ;     serial
            2w         ;     refresh
            2w         ;     retry
            2w         ;     expiry
@@ -80715,6 +80715,7 @@ iwtserve.com IN A 0.0.0.0
 jagoiklan.com IN A 0.0.0.0
 motionless-bus.com IN A 0.0.0.0
 mousheen.net IN A 0.0.0.0
+newrevive.detik.com IN A 0.0.0.0
 prizefamily.com IN A 0.0.0.0
 push.cnnindonesia.com IN A 0.0.0.0
 realwap.net IN A 0.0.0.0
