@@ -1,6 +1,6 @@
 $TTL 60
 @    IN    SOA        localhost.  filters.puredns.org.  (
-           20261210   ;     serial
+           20261211   ;     serial
            2w         ;     refresh
            2w         ;     retry
            2w         ;     expiry
