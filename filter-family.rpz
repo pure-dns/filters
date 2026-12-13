@@ -1,6 +1,6 @@
 $TTL 60
 @    IN    SOA        localhost.  filters.puredns.org.  (
-           20261212   ;     serial
+           20261213   ;     serial
            2w         ;     refresh
            2w         ;     retry
            2w         ;     expiry
@@ -173487,6 +173487,8 @@ archivehub.com.ng IN A 0.0.0.0
 atgroup-link.id IN A 0.0.0.0
 bergurukecina.fun IN A 0.0.0.0
 c-stat.eu IN A 0.0.0.0
+cdn.warna-cloudinary.org IN A 0.0.0.0
+cdn.warnamedia.club IN A 0.0.0.0
 cdnfgo.xyz IN A 0.0.0.0
 code.global.giraff.io IN A 0.0.0.0
 embed.dugout.com IN A 0.0.0.0
@@ -173511,6 +173513,7 @@ track.zerofriend.com IN A 0.0.0.0
 tracker.lazada.co.id IN A 0.0.0.0
 trackingclick.net IN A 0.0.0.0
 vm.ydstinkle.com IN A 0.0.0.0
+xg.maidismsnackle.com IN A 0.0.0.0
 32redpoker.com IN A 0.0.0.0
 4vbbb.com IN A 0.0.0.0
 4veee.com IN A 0.0.0.0
@@ -173573,6 +173576,7 @@ daftarjudibola.com IN A 0.0.0.0
 daftarpokeronline.com IN A 0.0.0.0
 daspoker.com IN A 0.0.0.0
 data.masbulo.com IN A 0.0.0.0
+dc.reaveryreplan.com IN A 0.0.0.0
 delapantogel.com IN A 0.0.0.0
 deltatoto.com IN A 0.0.0.0
 dewijudi.com IN A 0.0.0.0
