@@ -1,6 +1,6 @@
 $TTL 60
 @    IN    SOA        localhost.  filters.puredns.org.  (
-           20261214   ;     serial
+           20261215   ;     serial
            2w         ;     refresh
            2w         ;     retry
            2w         ;     expiry
@@ -176584,6 +176584,7 @@ bio.wgauhh.xyz IN A 0.0.0.0
 biotogel.com IN A 0.0.0.0
 bisnis4d.bio IN A 0.0.0.0
 blindbetpoker.com IN A 0.0.0.0
+bmbg.web.id IN A 0.0.0.0
 boingbroggle.qpon IN A 0.0.0.0
 bojo.rajatravel.online IN A 0.0.0.0
 breedsmuteexams.com IN A 0.0.0.0
@@ -176827,4 +176828,5 @@ yetansd.com IN A 0.0.0.0
 yourpokercash.com IN A 0.0.0.0
 yu.befitkersey.com IN A 0.0.0.0
 zonaportal.org IN A 0.0.0.0
+zxclan.com IN A 0.0.0.0
 zzuolmapj.com IN A 0.0.0.0
