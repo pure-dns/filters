@@ -1,6 +1,6 @@
 $TTL 60
 @    IN    SOA        localhost.  filters.puredns.org.  (
-           20261217   ;     serial
+           20261218   ;     serial
            2w         ;     refresh
            2w         ;     retry
            2w         ;     expiry
@@ -176492,11 +176492,14 @@ webiklan.com IN A 0.0.0.0
 ads.mssb.cloud IN A 0.0.0.0
 afbcashidr.com IN A 0.0.0.0
 aurum.tirto.id IN A 0.0.0.0
+bmadss.com IN A 0.0.0.0
 bondeddarkenedswerve.com IN A 0.0.0.0
 brand.ad IN A 0.0.0.0
+colyoneabassin.com IN A 0.0.0.0
 dairouzy.net IN A 0.0.0.0
 decafeligiblyhad.com IN A 0.0.0.0
 doathair.com IN A 0.0.0.0
+driverhugoverblown.com IN A 0.0.0.0
 edomz.com IN A 0.0.0.0
 filebanner.com IN A 0.0.0.0
 gajukogyxywahu.com IN A 0.0.0.0
@@ -176512,6 +176515,7 @@ realwap.net IN A 0.0.0.0
 theme-sphere.com IN A 0.0.0.0
 villainoussession.com IN A 0.0.0.0
 vkwaeo.com IN A 0.0.0.0
+whalpacceded.com IN A 0.0.0.0
 archivehub.com.ng IN A 0.0.0.0
 atgroup-link.id IN A 0.0.0.0
 bergurukecina.fun IN A 0.0.0.0
@@ -176533,7 +176537,6 @@ nf.diamberproetid.com IN A 0.0.0.0
 rts.gdn IN A 0.0.0.0
 safelinkearn.com IN A 0.0.0.0
 scripts.jixie.media IN A 0.0.0.0
-servedby.mgid.com IN A 0.0.0.0
 statics1.tceru134gsur.ru IN A 0.0.0.0
 sv.sleeklyyallaer.com IN A 0.0.0.0
 terbit21.gdn IN A 0.0.0.0
@@ -176548,7 +176551,6 @@ xg.maidismsnackle.com IN A 0.0.0.0
 4veee.com IN A 0.0.0.0
 88togel.com IN A 0.0.0.0
 acquaintjokinglyscoring.com IN A 0.0.0.0
-acrossexterminatorfoggy.com IN A 0.0.0.0
 actionpoker.com IN A 0.0.0.0
 adroitdeceitcongestion.com IN A 0.0.0.0
 afapoker.com IN A 0.0.0.0
@@ -176578,14 +176580,12 @@ battueskink.com IN A 0.0.0.0
 bbm88.org IN A 0.0.0.0
 bebasjudi.com IN A 0.0.0.0
 belitogel.com IN A 0.0.0.0
-bellsgirdles.com IN A 0.0.0.0
 beritaagenjudi.com IN A 0.0.0.0
 bio.wgauhh.xyz IN A 0.0.0.0
 biotogel.com IN A 0.0.0.0
 bisnis4d.bio IN A 0.0.0.0
 blindbetpoker.com IN A 0.0.0.0
 bmbg.web.id IN A 0.0.0.0
-boingbroggle.qpon IN A 0.0.0.0
 bojo.rajatravel.online IN A 0.0.0.0
 breedsmuteexams.com IN A 0.0.0.0
 buffermotivatorsuffice.com IN A 0.0.0.0
@@ -176593,7 +176593,6 @@ bursajudibola.com IN A 0.0.0.0
 caramenangtogel.com IN A 0.0.0.0
 casinoclubpoker.com IN A 0.0.0.0
 cdn.assetcsn.site IN A 0.0.0.0
-cdn4ads.com IN A 0.0.0.0
 cdpoker.com IN A 0.0.0.0
 cek.to IN A 0.0.0.0
 celebpoker.com IN A 0.0.0.0
@@ -176611,7 +176610,6 @@ delapantogel.com IN A 0.0.0.0
 deltatoto.com IN A 0.0.0.0
 dewijudi.com IN A 0.0.0.0
 dewitogel.com IN A 0.0.0.0
-directyp.org IN A 0.0.0.0
 displayendpointstarring.com IN A 0.0.0.0
 dutatoto.com IN A 0.0.0.0
 dwabt.pro IN A 0.0.0.0
@@ -176625,7 +176623,6 @@ everypoker.com IN A 0.0.0.0
 farflung-permission.com IN A 0.0.0.0
 feltpoker.com IN A 0.0.0.0
 file-assist.xuzor.com IN A 0.0.0.0
-fozekikikiminu.com IN A 0.0.0.0
 fulahunslack.com IN A 0.0.0.0
 gacor.vin IN A 0.0.0.0
 gacor.zone IN A 0.0.0.0
@@ -176636,7 +176633,6 @@ getandplay.web.id IN A 0.0.0.0
 goldentigerpoker.com IN A 0.0.0.0
 goldentoto.com IN A 0.0.0.0
 goldtoto.com IN A 0.0.0.0
-greentrafsa.com IN A 0.0.0.0
 hokijudi99.com IN A 0.0.0.0
 hokitogel.com IN A 0.0.0.0
 homepokergames.com IN A 0.0.0.0
