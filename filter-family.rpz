@@ -1,6 +1,6 @@
 $TTL 60
 @    IN    SOA        localhost.  filters.puredns.org.  (
-           20261220   ;     serial
+           20261221   ;     serial
            2w         ;     refresh
            2w         ;     retry
            2w         ;     expiry
@@ -177803,6 +177803,7 @@ xg.maidismsnackle.com IN A 0.0.0.0
 acquaintjokinglyscoring.com IN A 0.0.0.0
 actionpoker.com IN A 0.0.0.0
 adroitdeceitcongestion.com IN A 0.0.0.0
+ads.kelasmalam.net IN A 0.0.0.0
 afapoker.com IN A 0.0.0.0
 ajar-poet.com IN A 0.0.0.0
 aksesin.top IN A 0.0.0.0
