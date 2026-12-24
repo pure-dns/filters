@@ -1,6 +1,6 @@
 $TTL 60
 @    IN    SOA        localhost.  filters.puredns.org.  (
-           20261223   ;     serial
+           20261224   ;     serial
            2w         ;     refresh
            2w         ;     retry
            2w         ;     expiry
@@ -177984,6 +177984,7 @@ promosi.snsa7.com IN A 0.0.0.0
 promosi.wfgg7.com IN A 0.0.0.0
 pusatjudibola.com IN A 0.0.0.0
 pvpmetavip.com IN A 0.0.0.0
+pxltag.com IN A 0.0.0.0
 rajapoker88.com IN A 0.0.0.0
 rajatogel.com IN A 0.0.0.0
 rajatoto.com IN A 0.0.0.0
@@ -178054,6 +178055,7 @@ totobet4d.com IN A 0.0.0.0
 totomaster.com IN A 0.0.0.0
 truepoker.com IN A 0.0.0.0
 tuanmuda88baja.com IN A 0.0.0.0
+tybacogytygogi.com IN A 0.0.0.0
 tyliontentful.com IN A 0.0.0.0
 tzetzessmoking.com IN A 0.0.0.0
 ufo777link.com IN A 0.0.0.0
