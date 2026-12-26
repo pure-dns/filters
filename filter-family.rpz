@@ -1,6 +1,6 @@
 $TTL 60
 @    IN    SOA        localhost.  filters.puredns.org.  (
-           20261225   ;     serial
+           20261226   ;     serial
            2w         ;     refresh
            2w         ;     retry
            2w         ;     expiry
@@ -177788,6 +177788,7 @@ rts.gdn IN A 0.0.0.0
 safelinkearn.com IN A 0.0.0.0
 scripts.jixie.media IN A 0.0.0.0
 statics1.tceru134gsur.ru IN A 0.0.0.0
+surpassjaypiet.com IN A 0.0.0.0
 sv.sleeklyyallaer.com IN A 0.0.0.0
 terbit21.gdn IN A 0.0.0.0
 track.aptitudemedia.co IN A 0.0.0.0
